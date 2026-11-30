@@ -1,0 +1,8 @@
+name = "learn-mcp-step-03"
+main = "src/index.ts"
+compatibility_date = "2026-11-28"
+compatibility_flags = ["nodejs_compat"]
+
+[[kv_namespaces]]
+binding = "NOTES"
+id = "f1008d03efba4684aaf729a74471c48b"

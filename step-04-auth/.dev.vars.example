@@ -1,0 +1,7 @@
+# Copy to `.dev.vars` for `wrangler dev`. NEVER commit `.dev.vars`.
+# For production use `wrangler secret put BETTER_AUTH_SECRET` etc.
+# BETTER_AUTH_SECRET: min 32 random chars. Generate: openssl rand -base64 32
+BETTER_AUTH_SECRET=replace-with-32-plus-random-chars-not-this-string
+# Canonical origin of this Worker, no trailing slash. The MCP resource is `${BETTER_AUTH_URL}/mcp`.
+# Local default `http://localhost:8787` is used if unset; set explicitly for clarity.
+BETTER_AUTH_URL=http://localhost:8787

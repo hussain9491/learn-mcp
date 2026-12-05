@@ -10,9 +10,15 @@ coverage/
 # Secrets: never commit these (your fork is public)
 .dev.vars
 .dev.vars.*
-!.dev.vars.example
+.dev.env
+.dev.env.*
 .env
 .env.*
+*.env
+*.env.*
+# re-allow committed, non-secret examples (keep AFTER the ignore lines above)
+!.dev.vars.example
+!.dev.env.example
 !.env.example
 
 # OS and editor clutter
